@@ -1742,3 +1742,4 @@
 | 2026-12-04 12:00 | Great things never come from comfort zones. | Anonymous |
 | 2026-12-04 12:00 | Push yourself, because no one else is going to do it for you. | Anonymous |
 | 2026-12-04 12:01 | Success doesn’t just find you. You have to go out and get it. | Anonymous |
+| 2026-12-04 12:01 | Believe you can and you're halfway there. | Theodore Roosevelt |
