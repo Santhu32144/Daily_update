@@ -1807,3 +1807,4 @@
 | 2026-12-15 17:36 | Success doesn’t just find you. You have to go out and get it. | Anonymous |
 | 2026-12-15 17:36 | Success doesn’t just find you. You have to go out and get it. | Anonymous |
 | 2026-12-15 17:36 | Believe you can and you're halfway there. | Theodore Roosevelt |
+| 2026-12-15 17:36 | Push yourself, because no one else is going to do it for you. | Anonymous |
